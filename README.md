@@ -33,7 +33,9 @@ Real-time fire and smoke detection using a camera feed.
 
 Watch FireWatch in action, demonstrating AI-powered fire and smoke detection.
 
-[▶ Watch the Demo Video](screenshots/demo.mp4)
+
+
+
 
 ## Technologies
 
