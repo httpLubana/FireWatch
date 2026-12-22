@@ -1,5 +1,4 @@
-
-#  FireWatch – AI-Powered Fire & Smoke Detection
+# 🔥 FireWatch – AI-Powered Fire & Smoke Detection
 
 FireWatch is a computer vision application designed to detect fire and smoke using deep learning and YOLO object detection models.
 
@@ -15,6 +14,26 @@ Developed as a Computer Engineering graduation project, FireWatch combines artif
 - Detection history and statistics
 - User registration and authentication
 - Interactive dashboard
+
+## Screenshots
+
+### Image Detection
+
+Fire and smoke detection on uploaded images.
+
+![Image Detection](screenshots/image-detection.webp)
+
+### Live Camera Detection
+
+Real-time fire and smoke detection using a camera feed.
+
+![Live Detection](screenshots/live-detection.png)
+
+## Demo Video
+
+Watch FireWatch in action, demonstrating AI-powered fire and smoke detection.
+
+[▶ Watch the Demo Video](screenshots/demo.mp4)
 
 ## Technologies
 
@@ -43,6 +62,11 @@ FireWatch/
 │   ├── app.py
 │   └── weights/
 │       └── newbest.pt
+├── screenshots/
+│   ├── image-detection.webp
+│   ├── live-detection.png
+│   └── demo.mp4
+├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
@@ -60,28 +84,30 @@ cd FireWatch
 
 Create a virtual environment and install dependencies:
 
-```bash
+```cmd
 py -3.11 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 ## Running the Application
 
-Start the backend:
+### 1. Start the Backend
 
-```bash
+```cmd
 cd backend
 ..\.venv\Scripts\python.exe -m uvicorn main:app --reload
 ```
 
-Open a second terminal in the project root and start the frontend:
+### 2. Start the Frontend
 
-```bash
+Open a second terminal in the project root:
+
+```cmd
 cd frontend
 ..\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Open the application:
+### 3. Open the Application
 
 - Frontend: http://localhost:8501
 - API documentation: http://localhost:8000/docs
@@ -99,14 +125,3 @@ This project is intended for educational and research purposes. It is not a repl
 Developed as a Computer Engineering graduation project.
 
 GitHub: https://github.com/httpLubana
-## Screenshots
-
-### Image Detection
-Fire and smoke detection on uploaded images.
-
-![Image Detection](screenshots/image-detection.webp)
-
-### Live Camera Detection
-Real-time fire and smoke detection using a camera feed.
-
-![Live Detection](screenshots/live-detection.png)
