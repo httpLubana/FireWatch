@@ -1,3 +1,11 @@
+
+
+https://github.com/user-attachments/assets/5247fd68-8a18-4f52-acf5-3626df8048dc
+
+
+
+
+
 # 🔥 FireWatch – AI-Powered Fire & Smoke Detection
 
 FireWatch is a computer vision application designed to detect fire and smoke using deep learning and YOLO object detection models.
