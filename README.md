@@ -99,3 +99,14 @@ This project is intended for educational and research purposes. It is not a repl
 Developed as a Computer Engineering graduation project.
 
 GitHub: https://github.com/httpLubana
+## Screenshots
+
+### Image Detection
+Fire and smoke detection on uploaded images.
+
+![Image Detection](screenshots/image-detection.webp)
+
+### Live Camera Detection
+Real-time fire and smoke detection using a camera feed.
+
+![Live Detection](screenshots/live-detection.png)
